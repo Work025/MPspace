@@ -1,0 +1,119 @@
+.contact {
+    width: 100%;
+    min-height: 100vh;
+    padding: 120px 100px;
+    background: #111;
+    color: #fff;
+}
+
+.contact-wrapper {
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+/* LEFT SIDE */
+.contact-info {
+    flex: 1;
+}
+
+.contact-info h1 {
+    font-size: 42px;
+    margin-bottom: 25px;
+}
+
+.contact-info p {
+    color: #aaa;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.info-item {
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.info-item strong {
+    color: #FA8112;
+    margin-bottom: 5px;
+}
+
+.info-item a {
+    text-decoration: none;
+    color: #ddd;
+    transition: 0.3s;
+}
+
+.info-item a:hover {
+    color: #FA8112;
+}
+
+/* RIGHT SIDE FORM */
+.contact-form {
+    flex: 1;
+    background: #1a1a1a;
+    padding: 40px;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Glow effect */
+.contact-form::before {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(250, 129, 18, 0.15), transparent 70%);
+    top: -100px;
+    right: -100px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 14px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: #222;
+    color: #fff;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border: 1px solid #FA8112;
+}
+
+.contact-form button {
+    padding: 14px;
+    border-radius: 8px;
+    border: none;
+    background: #FA8112;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: #ff9b3d;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(250, 129, 18, 0.3);
+}
+
+@media (max-width: 900px) {
+    .contact {
+        padding: 80px 30px;
+    }
+
+    .contact-wrapper {
+        flex-direction: column;
+        gap: 50px;
+    }
+}
